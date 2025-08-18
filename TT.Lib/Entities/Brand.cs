@@ -4,8 +4,8 @@ using System.Text;
 
 namespace TT.Lib.Entities
 {
-    public class Brand : BaseName, IId
-    {
-        public ICollection<Product> Products { get; set; }
-    }
+	public class Brand : BaseName, IId
+	{
+		public IEnumerable<Product> Products { get; set; }
+	}
 }
